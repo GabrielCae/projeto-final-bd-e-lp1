@@ -22,6 +22,3 @@ Os outros arquivos da pasta banco são o 05_consultas.sql (consultas com os resu
 1. Abra app\MonitoramentoAmbiental.csproj no Visual Studio.
 2. No arquivo app\appsettings.json, troque a senha pelo valor do seu MySQL. Servidor, porta, banco e usuário também ficam ali.
 3. Execute com F5. O menu principal abre os cadastros de todas as tabelas, as consultas e os relatórios em Excel.
-
-## Antes de apresentar
-Algumas consultas usam a hora atual (últimas 24 horas, sem leitura há mais de uma hora). Para os dados acompanharem o momento da apresentação, use o botão "Regerar leituras" do menu principal ou rode CALL sp_gerar_leituras(93);
